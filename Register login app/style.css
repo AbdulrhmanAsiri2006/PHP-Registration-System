@@ -1,0 +1,84 @@
+/**/
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgba(59, 22, 22, 0.489);
+}
+
+.reg-header, .login-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.inscont {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    
+}
+.reg-form {
+    width: 100%;
+    max-width: 600px;
+} 
+ input {
+    display: block;
+    width: 80%;
+    padding: 25px;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 22px;
+}
+
+.tc {
+    width: 30px;
+    height: 20px;
+    margin: 0;
+    margin-right: 5px;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.center a {
+    margin: 0 0 0 16px;
+    font-size: 22px;
+    color: rgb(25, 32, 255);
+}
+
+label {
+    font-size: 22px;
+}
+
+.errormsg {
+    text-align: center;
+    background-color: brown;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    width: 200px;
+    margin: 19px auto;
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 0 5px black;
+}
+
+/* .suc {
+    text-align: center;
+    background-color: rgb(6, 148, 6);
+    color: rgb(234, 230, 230);
+} */
