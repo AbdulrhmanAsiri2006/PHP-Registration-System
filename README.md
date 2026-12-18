@@ -70,4 +70,4 @@ Make sure these settings match your local MySQL configuration.
 
 Open your browser and navigate to:
 
-`http://localhost/PHP register login app/`
+`http://localhost/PHP Register login app/`
